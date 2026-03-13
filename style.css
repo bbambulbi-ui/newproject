@@ -1,5 +1,11 @@
 .newproject {
-    font-size: 50px;
-    background: red;
-    margin: 50px;
+  font-size: 50px;
+  background: red;
+  margin: 50px;
+}
+
+.sec2 {
+  font-size: 50px;
+  background: blue;
+  margin: 50px;
 }
